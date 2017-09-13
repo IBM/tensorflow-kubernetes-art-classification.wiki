@@ -6,7 +6,7 @@ Classify Art using Distributed TensorFlow on Kubernetes
 
 # Short Description
 
-Short description of the journey
+Train an image classification model with the ability to scale out using distributed TensorFlow on Kubernetes.
 
 # Offering Type
 
@@ -14,7 +14,7 @@ Cognitive
 
 # Introduction
 
-Two sentence introduction
+TensorFlow is an open-source library for Deep Learning from Google.  Training a Deep Learning model is very computationally intensive, often taking days or weeks;  therefore, the ability to scale and to use accelerator such as GPU is critical.  TensorFlow supports GPU and running in distributed mode for scaling.  Kubernetes, a container orchestration system, provides a the perfect platform running in distributed mode.  
 
 # Author
 
@@ -34,8 +34,7 @@ link to youtube video
 
 # Overview
 
-Two to three sentences about what the journey does and uses.
-
+In this developer journey, we will use Deep Learning to train an image classification model. The data comes from the art collection at the New York Metropolitan Museum of Art;  the label comes from the metadata in Google BigQuery. We will use the Inception model implemented in TensorFlow and we will run the training on a Kubernetes cluster.
 When the reader has completed this journey, they will understand how to:
 
 * goal 1
