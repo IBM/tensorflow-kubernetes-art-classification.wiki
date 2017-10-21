@@ -41,7 +41,6 @@ To use the model, we provide as input a picture of a painting and the model will
 When the reader has completed this journey, they will understand how to:
 
 * Collect and process the data for Deep Learning in TensorFlow
-* Configure Distributed TensorFlow to run on a cluster of servers
 * Configure and deploy TensorFlow to run on a Kubernetes cluster
 * Train an advanced image classification Neural Network
 * Use TensorBoard to visualize and understand the training process
@@ -49,23 +48,36 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![](link to architecture.png)
+![](doc/source/images/architecture.png)
 
-1. Step 1
-2. Step 2
+1. Inspect the available attributes in the Google BigQuery database for the Met art collection
+2. Create the labeled dataset using the attribute selected
+3. Select a model for image classification from the set of available public models and deploy to IBM Bluemix
+4. Run the training on Kubernetes, optionally using GPU if available
+5. Save the trained model and logs
+6. Visualize the training with TensorBoard
+7. Load the trained model in Kubernetes and run an inference on a new art drawing to see the classification
 
 # Included components
 
-* [title](link): description
+* [TensorFlow](http://www.tensorflow.org): An open-source library for implementing Deep Learning models
+* [Image classification models](https://github.com/tensorflow/models/tree/master/slim): an implementation of the Inception neural network for image classification
+* [Google metadata for Met Art collection](https://bigquery.cloud.google.com/dataset/bigquery-public-data:the_met?pli=1): a database containing metadata for the art collection at the New York Metropolitan Museum of Art
+* [Met Art collection](link): a collection of over 200,000 public art artifacts, including paintings, books, etc.
+* [Kubernetes cluster](https://kubernetes.io): an open-source system for orchestrating containers on a cluster of servers
+* [IBM Bluemix Container Service](https://console.ng.bluemix.net/docs/containers/container_index.html?cm_sp=dw-bluemix-_-code-_-devcenter): a public service from IBM that hosts users applications on Docker and Kubernetes
+
 
 # Featured technologies
 
-* [title](link): description
+* [TensorFlow](https://www.tensorflow.org): Deep Learning library
+* [TensorFlow models](https://github.com/tensorflow/models/tree/master/research/slim): public models for Deep Learning
+* [Kubernetes](https://kubernetes.io):  Container orchestration
+* [IBM Bluemix](https://bluemix.net):  IBM Container service
 
 # Blog
 
 [Visualizing High Dimension data for Deep Learning](https://docs.google.com/document/d/1CPjT6t_8UXS_2wLQQc1HUabePKwjkb4gh83Nl6kL8_0/edit?usp=sharing)
-
 
 # Links
 
