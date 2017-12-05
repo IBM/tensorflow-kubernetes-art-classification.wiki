@@ -79,5 +79,12 @@ When the reader has completed this Code Pattern, they will understand how to:
 [Visualizing High Dimension data for Deep Learning](https://docs.google.com/document/d/1CPjT6t_8UXS_2wLQQc1HUabePKwjkb4gh83Nl6kL8_0/edit?usp=sharing)
 
 # Links
+* [IBM Cloud Container Service](https://console.ng.bluemix.net/docs/containers/container_index.html?cm_sp=dw-bluemix-_-code-_-devcenter): A public service from IBM that hosts users applications on Docker and Kubernetes
+* [TensorFlow](http://www.tensorflow.org): An open-source library for implementing Deep Learning models
+* [Kubernetes cluster](https://kubernetes.io): An open-source system for orchestrating containers on a cluster of servers
+* [New York Metropolitan Museum of Art](https://metmuseum.org): The museum hosts a collection of over 450,000 public art artifacts, including paintings, books, etc.
+* [Google metadata for Met Art collection](https://bigquery.cloud.google.com/dataset/bigquery-public-data:the_met?pli=1): A database containing metadata for over 200,000 items from the art collection at the New York Metropolitan Museum of Art
+* [Google BigQuery](https://bigquery.cloud.google.com): a web service that provides interactive analysis of massive datasets
+* [Image classification models](https://github.com/tensorflow/models/tree/master/slim): An implementation of the Inception neural network for image classification
 
 * [title](link): description
