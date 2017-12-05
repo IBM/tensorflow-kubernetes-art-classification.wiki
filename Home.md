@@ -14,7 +14,7 @@ Cognitive
 
 # Introduction
 
-This journey shows how to build your own data set and train a model for image classification.  The models are available in  TensorFlow and are run on a Kubernetes cluster.  The demonstration code pulls data and labels from the New York Metropolitan Museum of Art website and Google BigQuery.  IBM Bluemix container service provides the Kubernetes cluster.  Developers can modify the code to build different image data sets and select from a collection of public model such as Inception, VGG, Resnet, Alexnet, Mobilenet, etc.  
+This Code Pattern shows how to build your own data set and train a model for image classification.  The models are available in  TensorFlow and are run on a Kubernetes cluster.  The demonstration code pulls data and labels from the New York Metropolitan Museum of Art website and Google BigQuery.  IBM Cloud container service provides the Kubernetes cluster.  Developers can modify the code to build different image data sets and select from a collection of public model such as Inception, VGG, Resnet, Alexnet, Mobilenet, etc.  
 
 # Author
 
@@ -34,11 +34,11 @@ https://youtu.be/I-8xmMxo-RQ
 
 # Overview
 
-In this developer journey, we will use Deep Learning to train an image classification model. The data comes from the art collection at the New York Metropolitan Museum of Art and the metadata from Google BigQuery. We will use the Inception model implemented in TensorFlow and we will run the training on a Kubernetes cluster.
+In this Code Pattern, we will use Deep Learning to train an image classification model. The data comes from the art collection at the New York Metropolitan Museum of Art and the metadata from Google BigQuery. We will use the Inception model implemented in TensorFlow and we will run the training on a Kubernetes cluster.
 We will save the trained model and load it later to perform inference.
 To use the model, we provide as input a picture of a painting and the model will return the likely culture, for instance Italian Florence art. The user can choose other attributes to classify the art collection, for instance author, time period, etc. Depending on the compute resource available, the user can choose the number of images to train, the number of classes to use, etc. In this journey, we will select a small set of image and a small number of classes to allow the training to complete within a reasonable amount of time. With a large data set, the training may take days or weeks.
 
-When the reader has completed this journey, they will understand how to:
+When the reader has completed this Code Pattern, they will understand how to:
 
 * Collect and process the data for Deep Learning in TensorFlow
 * Configure and deploy TensorFlow to run on a Kubernetes cluster
@@ -48,11 +48,11 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![](doc/source/images/architecture.png)
+![](https://raw.githubusercontent.com/IBM/tensorflow-kubernetes-art-classification/master/doc/source/images/architecture.png)
 
 1. Inspect the available attributes in the Google BigQuery database for the Met art collection
 2. Create the labeled dataset using the attribute selected
-3. Select a model for image classification from the set of available public models and deploy to IBM Bluemix
+3. Select a model for image classification from the set of available public models and deploy to IBM Cloud
 4. Run the training on Kubernetes, optionally using GPU if available
 5. Save the trained model and logs
 6. Visualize the training with TensorBoard
@@ -65,7 +65,7 @@ When the reader has completed this journey, they will understand how to:
 * [Google metadata for Met Art collection](https://bigquery.cloud.google.com/dataset/bigquery-public-data:the_met?pli=1): a database containing metadata for the art collection at the New York Metropolitan Museum of Art
 * [Met Art collection](link): a collection of over 200,000 public art artifacts, including paintings, books, etc.
 * [Kubernetes cluster](https://kubernetes.io): an open-source system for orchestrating containers on a cluster of servers
-* [IBM Bluemix Container Service](https://console.ng.bluemix.net/docs/containers/container_index.html?cm_sp=dw-bluemix-_-code-_-devcenter): a public service from IBM that hosts users applications on Docker and Kubernetes
+* [IBM Cloud Container Service](https://console.ng.bluemix.net/docs/containers/container_index.html?cm_sp=dw-bluemix-_-code-_-devcenter): a public service from IBM that hosts users applications on Docker and Kubernetes
 
 
 # Featured technologies
@@ -73,7 +73,6 @@ When the reader has completed this journey, they will understand how to:
 * [TensorFlow](https://www.tensorflow.org): Deep Learning library
 * [TensorFlow models](https://github.com/tensorflow/models/tree/master/research/slim): public models for Deep Learning
 * [Kubernetes](https://kubernetes.io):  Container orchestration
-* [IBM Bluemix](https://bluemix.net):  IBM Container service
 
 # Blog
 
