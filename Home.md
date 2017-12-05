@@ -61,11 +61,11 @@ When the reader has completed this Code Pattern, they will understand how to:
 # Included components
 
 * [TensorFlow](http://www.tensorflow.org): An open-source library for implementing Deep Learning models
-* [Image classification models](https://github.com/tensorflow/models/tree/master/slim): an implementation of the Inception neural network for image classification
-* [Google metadata for Met Art collection](https://bigquery.cloud.google.com/dataset/bigquery-public-data:the_met?pli=1): a database containing metadata for the art collection at the New York Metropolitan Museum of Art
-* [Met Art collection](link): a collection of over 200,000 public art artifacts, including paintings, books, etc.
-* [Kubernetes cluster](https://kubernetes.io): an open-source system for orchestrating containers on a cluster of servers
-* [IBM Cloud Container Service](https://console.ng.bluemix.net/docs/containers/container_index.html?cm_sp=dw-bluemix-_-code-_-devcenter): a public service from IBM that hosts users applications on Docker and Kubernetes
+* [Image classification models](https://github.com/tensorflow/models/tree/master/research/slim): A set of models for image classification implemented using the TensorFlow Slim high level API
+* [New York Metropolitan Museum of Art](https://metmuseum.org): The museum hosts a collection of over 450,000 public art artifacts, including paintings, books, etc.
+* [Google metadata for the Met Art collection](https://bigquery.cloud.google.com/dataset/bigquery-public-data:the_met?pli=1): a database containing metadata for over 200,000 items from the art collection at the New York Metropolitan Museum of Art
+* [Kubernetes cluster](https://kubernetes.io): An open-source system for orchestrating containers on a cluster of servers
+* [IBM Cloud Container Service](https://console.ng.bluemix.net/docs/containers/container_index.html?cm_sp=dw-bluemix-_-code-_-devcenter): A public service from IBM that hosts users applications on Docker and Kubernetes
 
 
 # Featured technologies
