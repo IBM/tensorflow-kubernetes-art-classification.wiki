@@ -85,6 +85,4 @@ When the reader has completed this Code Pattern, they will understand how to:
 * [New York Metropolitan Museum of Art](https://metmuseum.org): The museum hosts a collection of over 450,000 public art artifacts, including paintings, books, etc.
 * [Google metadata for Met Art collection](https://bigquery.cloud.google.com/dataset/bigquery-public-data:the_met?pli=1): A database containing metadata for over 200,000 items from the art collection at the New York Metropolitan Museum of Art
 * [Google BigQuery](https://bigquery.cloud.google.com): a web service that provides interactive analysis of massive datasets
-* [Image classification models](https://github.com/tensorflow/models/tree/master/slim): An implementation of the Inception neural network for image classification
-
-* [title](link): description
+* [Image classification models](https://github.com/tensorflow/models/tree/master/research/slim): A set of models for image classification implemented using the TensorFlow Slim high level API. 
